@@ -1,0 +1,6 @@
+{
+  "checked_at": null,
+  "status": "aguardando primeira execução",
+  "message": "Workflow agendado a cada quatro horas. Nenhuma coleta validada ainda; conferir SIGAA diretamente.",
+  "sources": []
+}
