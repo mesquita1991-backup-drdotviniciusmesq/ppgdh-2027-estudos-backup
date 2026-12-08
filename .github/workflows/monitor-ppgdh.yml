@@ -1,0 +1,27 @@
+name: Monitor PPGDH 2027
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: ppgdh-monitor
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar fontes oficiais
+        run: python3 scripts/monitor_ppgdh.py
+      - name: Atualizar painel publico
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add monitor-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Monitor: atualizar estado das fontes PPGDH"
+            git push
+          fi
