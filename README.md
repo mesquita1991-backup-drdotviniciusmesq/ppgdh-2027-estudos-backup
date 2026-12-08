@@ -1,2 +1,1 @@
-# ppgdh-2027-estudos
-Portal independente de estudo e planejamento do processo seletivo PPGDH 2027. Dados pessoais carregados apenas no dispositivo.
+# Horizonte — PPGDH 2027\nPortal independente, estático, sem backend. O kit pessoal não pertence ao repositório: importe o JSON pelo navegador. Não publique arquivos pessoais, projeto inédito ou backups de progresso.\n
