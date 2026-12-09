@@ -17,6 +17,7 @@ jobs:
       - name: Verificar fontes oficiais
         run: python3 scripts/monitor_ppgdh.py
       - name: Atualizar painel publico
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
