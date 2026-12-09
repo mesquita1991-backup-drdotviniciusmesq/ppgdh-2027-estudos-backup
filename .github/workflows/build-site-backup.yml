@@ -1,0 +1,67 @@
+name: Publish one-time site backup
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "assets/backups/**"
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Build complete site snapshot
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile, ZIP_DEFLATED
+          from hashlib import sha256
+          from datetime import datetime, timezone
+          import subprocess
+          root=Path(".")
+          out=root/"assets/backups/horizonte-ppgdh-2027-backup-v3.13.0.zip"
+          files=[]
+          for p in sorted(root.rglob("*")):
+              if not p.is_file():
+                  continue
+              rel=p.as_posix()
+              if rel.startswith(".git/") or rel == ".git":
+                  continue
+              if rel == ".github/workflows/build-site-backup.yml":
+                  continue
+              if rel.startswith("assets/backups/") and (rel.endswith(".zip") or rel.endswith(".sha256")):
+                  continue
+              files.append((p,rel))
+          commit=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
+          info=(
+              "Horizonte — backup completo dos arquivos do site\\n"
+              "Versão do site: 3.13.0 · Linha 3\\n"
+              f"Gerado em (UTC): {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S')}\\n"
+              f"Commit-fonte: {commit}\\n"
+              "Conteúdo: páginas, código, dados, scripts, workflows e PDFs arquivados.\\n"
+              "Não inclui: histórico interno do Git (.git) nem progresso/dados pessoais salvos localmente nos navegadores.\\n"
+              "Repositório-fonte: https://github.com/mesquita1991/ppgdh-2027-estudos\\n"
+          )
+          with ZipFile(out,"w",ZIP_DEFLATED,compresslevel=9) as z:
+              sums=[]
+              for p,rel in files:
+                  data=p.read_bytes()
+                  path="horizonte-ppgdh-2027-estudos/"+rel
+                  z.writestr(path,data)
+                  sums.append(f"{sha256(data).hexdigest()}  {path}")
+              z.writestr("horizonte-ppgdh-2027-estudos/BACKUP-INFO.txt",info)
+              z.writestr("horizonte-ppgdh-2027-estudos/SHA256SUMS.txt","\\n".join(sums)+"\\n")
+          digest=sha256(out.read_bytes()).hexdigest()
+          (root/"assets/backups/horizonte-ppgdh-2027-backup-v3.13.0.zip.sha256").write_text(f"{digest}  {out.name}\\n")
+          PY
+      - name: Commit archive and remove builder
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/backups/
+          git rm .github/workflows/build-site-backup.yml
+          git commit -m "Publish downloadable site backup v3.13.0"
+          git push origin HEAD:main

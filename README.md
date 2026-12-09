@@ -1,1 +1,9 @@
-# Horizonte — PPGDH 2027\nPortal independente, estático, sem backend. O kit pessoal não pertence ao repositório: importe o JSON pelo navegador. Não publique arquivos pessoais, projeto inédito ou backups de progresso.\n
+# Horizonte — PPGDH 2027
+
+Portal independente e estático de preparação ao PPGDH 2027.
+
+## Backup completo
+
+A cópia ZIP disponível em `assets/backups/` reúne os arquivos publicados, os materiais arquivados, os dados do projeto e os scripts/workflows do repositório no momento da versão indicada. Não inclui o histórico interno do Git nem dados locais salvos no navegador de cada usuário.
+
+O progresso de estudo permanece no navegador e não é enviado ao servidor. O kit pessoal e os dados individuais não fazem parte deste repositório.
