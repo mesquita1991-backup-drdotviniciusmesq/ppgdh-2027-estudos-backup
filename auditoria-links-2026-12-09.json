@@ -5,22 +5,7 @@
   "unique_urls": 49,
   "reachable": 43,
   "auth_required": 5,
-  "failures": [
-    {
-      "url": "https://mesquita1991.github.io",
-      "source_files": [
-        "auditoria-links-2026-12-09.json",
-        "studio.js"
-      ],
-      "category": "Public document/site",
-      "status": 404,
-      "method": "GET",
-      "final_url": null,
-      "mime": null,
-      "pdf_signature": null,
-      "error": "HTTP 404"
-    }
-  ],
+  "failures": [],
   "links": [
     {
       "url": "https://accounts.google.com/gsi/client",
@@ -435,13 +420,15 @@
         "auditoria-links-2026-12-09.json",
         "studio.js"
       ],
-      "category": "Public document/site",
+      "category": "OAuth origin string (not a navigable link)",
       "status": 404,
       "method": "GET",
       "final_url": null,
       "mime": null,
       "pdf_signature": null,
-      "error": "HTTP 404"
+      "error": "HTTP 404",
+      "validation": "404 on bare domain root is expected: OAuth configuration checks only origin; actual application is at /ppgdh-2027-estudos/",
+      "report_as_link_failure": false
     },
     {
       "url": "https://revistas.ufg.br/teoria/article/download/58979/34175/270762",
@@ -737,5 +724,16 @@
       "file": "assets/fontes/edital-10-ppgdh-2026-original-consulta-2026-12-09.pdf",
       "sha256": "08083519bec9a321b17f7983d6df2e389c8efdab1453c137c83d6c59bfd2e6c5"
     }
-  ]
+  ],
+  "not_navigable_origin": [
+    {
+      "origin": "https://mesquita1991.github.io",
+      "status_on_GET": 404,
+      "reason": "Valid OAuth JavaScript origin; not an outbound href or download link"
+    }
+  ],
+  "functional_urls_reachable": 43,
+  "excluded_auth_endpoints": 5,
+  "non_navigation_origins": 1,
+  "summary": "49 referenced URLs checked: 43 public HTTP 200/206, 5 auth-only API/scope endpoints, 1 valid OAuth origin whose root intentionally serves HTTP 404. Zero failed navigable public links."
 }
