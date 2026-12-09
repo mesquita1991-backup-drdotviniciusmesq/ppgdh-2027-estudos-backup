@@ -91,7 +91,7 @@ function render(){document.getElementById("nav").innerHTML=tabs.map(x=>'<button 
 document.addEventListener("click",async e=>{const button=e.target.closest("button");if(!button)return;
 const d=button.dataset;if(d.tab){view=d.tab;location.hash=view;render();return}
 try{switch(d.act){
-case"pdfcheck":{const input=$("proposalFile"),file=input.files?.[0];if(!file)throw Error("Selecione o PDF que será submetido.");msg("Analisando o documento exclusivamente no navegador…");const parsed=await readPdf(file,true);S.audit=validatePdf(parsed,$("candidateName").value);S.docs.proposal={...docState("proposal"),sha256:parsed.sha256,bytes:parsed.bytes,pages:parsed.pages,fileCheckedAt:parsed.verifiedAt};save();render();msg("Análise concluída. Revise os avisos e confirme manualmente.");break}
+case"pdfcheck":{const input=$("proposalFile"),file=input.files?.[0];if(!file)throw Error("Selecione o PDF que será submetido.");msg("Analisando o documento exclusivamente no navegador…");const parsed=await readPdf(file,true);S.audit=validatePdf(parsed,$("candidateName").value);S.disclosures.pdfManual=false;S.docs.proposal={...docState("proposal"),sha256:parsed.sha256,bytes:parsed.bytes,pages:parsed.pages,fileCheckedAt:parsed.verifiedAt};save();render();msg("Análise concluída. Revise os avisos e confirme manualmente.");break}
 case"refreshMonitor":await renderMonitor();break;
 case"saveBarema":render();msg("Tabela atualizada sem alterar a calculadora original.");break;
 case"export":{const payload={schema:"horizonte-homologacao-v1",exportedAt:date(),disclaimer:"Manifesto privado de conferência, não documento oficial. Não contém os PDFs.",state:S};download(JSON.stringify(payload,null,2),"Horizonte_manifesto_homologacao.json","application/json");break}
@@ -100,10 +100,10 @@ case"reset":if(confirm("Apagar somente o manifesto desta central? O projeto e os
 document.addEventListener("change",async e=>{const t=e.target,d=t.dataset||{};try{
 if(d.apply!==undefined){let x=docState(d.apply);S.docs[d.apply]={...x,applies:t.checked,status:"pending"};save();render()}
 else if(d.docstatus!==undefined){let x=docState(d.docstatus);if(t.value==="confirmed"&&!x.sha256){t.value="review";msg("Para marcar como conferido, primeiro selecione um PDF real.");}S.docs[d.docstatus]={...x,status:t.value,reviewedAt:date()};save()}
-else if(d.docfile!==undefined){const f=t.files?.[0];if(!f)return;msg("Identificando PDF local; nenhum arquivo será enviado.");let z=await readPdf(f,false);S.docs[d.docfile]={...docState(d.docfile),sha256:z.sha256,pages:z.pages,bytes:z.bytes,fileCheckedAt:z.verifiedAt,status:"review"};fileNames[d.docfile]=f.name;save();render();msg("Arquivo lido tecnicamente. Confira o conteúdo antes de marcar como conferido.")}
+else if(d.docfile!==undefined){const f=t.files?.[0];if(!f)return;msg("Identificando PDF local; nenhum arquivo será enviado.");let z=await readPdf(f,false);if(d.docfile==="barema"&&docState("barema").sha256!==z.sha256){for(const x of Object.values(S.barema))x.checked=false;}S.docs[d.docfile]={...docState(d.docfile),sha256:z.sha256,pages:z.pages,bytes:z.bytes,fileCheckedAt:z.verifiedAt,status:"review"};fileNames[d.docfile]=f.name;save();render();msg("Arquivo lido tecnicamente. Confira o conteúdo antes de marcar como conferido.")}
 else if(d.academic!==undefined){const x=S.academic[d.academic]||{};S.academic[d.academic]={...x,status:t.value};save()}
 else if(d.bibliography!==undefined){const x=S.bibliography[d.bibliography]||{};S.bibliography[d.bibliography]={...x,status:t.value};save()}
-else if(d.bqty!==undefined){const x=S.barema[d.bqty]||{};S.barema[d.bqty]={...x,qty:Math.max(0,Math.min(50,Math.floor(Number(t.value)||0)))};save()}
+else if(d.bqty!==undefined){const x=S.barema[d.bqty]||{};S.barema[d.bqty]={...x,qty:Math.max(0,Math.min(50,Math.floor(Number(t.value)||0))),checked:false};save()}
 else if(d.bcheck!==undefined){const x=S.barema[d.bcheck]||{};if(t.checked&&!docState("barema").sha256){t.checked=false;msg("Carregue primeiro o PDF unificado do Anexo VI no dossiê.");}else if(t.checked&&!/^\s*\d+(?:\s*[-–]\s*\d+)?(?:\s*,\s*\d+(?:\s*[-–]\s*\d+)?)*\s*$/.test(x.page||"")){t.checked=false;msg("Informe páginas ou intervalos numéricos de comprovação.");}else if(t.checked){const max=docState("barema").pages||0;const ns=(x.page||"").match(/\d+/g)?.map(Number)||[];if(ns.some(n=>n<1||n>max)){t.checked=false;msg("Página indicada fora das "+max+" páginas do PDF unificado.");}}S.barema[d.bcheck]={...x,checked:t.checked};save()}
 else if(t.id==="manualPdf"){S.disclosures.pdfManual=t.checked;save()}
 }catch(err){msg("Verificação indisponível: "+err.message)}});
@@ -111,7 +111,7 @@ document.addEventListener("input",e=>{const t=e.target,d=t.dataset||{};
 if(d.docnote!==undefined){const x=docState(d.docnote);S.docs[d.docnote]={...x,note:t.value};save()}
 else if(d.acnote!==undefined){const x=S.academic[d.acnote]||{};S.academic[d.acnote]={...x,note:t.value};save()}
 else if(d.bibnote!==undefined){const x=S.bibliography[d.bibnote]||{};S.bibliography[d.bibnote]={...x,note:t.value};save()}
-else if(d.bpage!==undefined){const x=S.barema[d.bpage]||{};S.barema[d.bpage]={...x,page:t.value};save()}});
+else if(d.bpage!==undefined){const x=S.barema[d.bpage]||{};S.barema[d.bpage]={...x,page:t.value,checked:false};save()}});
 window.addEventListener("hashchange",()=>{const hash=location.hash.slice(1);if(tabs.some(x=>x[0]===hash)&&view!==hash){view=hash;render()}});
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 render();
