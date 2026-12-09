@@ -101,7 +101,12 @@ def run():
               "digest":oldsources.get(name,{}).get("digest"),"required":True}
         try:
             raw,parsed=read(url,kind)
-            new=jsonhash(parsed) if kind=="json" else digest(raw)
+            if kind == "html":
+                # Programme news fingerprint is calculated from relevant 2027
+                # titles and links below, never from volatile page markup.
+                item.update(status="verificado",bytes=len(raw))
+                return parsed
+            new=jsonhash(parsed)
             oldhash=item.get("digest")
             item.update(status="verificado",digest=new,changed=bool(oldhash and oldhash!=new),
                         bytes=len(raw),baseline=not bool(oldhash))
