@@ -1,6 +1,100 @@
 {
-  "checked_at": null,
-  "status": "aguardando primeira execução",
-  "message": "Workflow agendado a cada quatro horas. Nenhuma coleta validada ainda; conferir SIGAA diretamente.",
-  "sources": []
+  "checked_at": "2026-12-09T01:56:28.914314+00:00",
+  "status": "parcial",
+  "message": "Alteracoes em titulos/links especificos exigem conferencia oficial; anexos com mesmo link nao sao monitorados. Ausencia de coleta nao confirma ausencia de novidades.",
+  "sources": [
+    {
+      "url": "https://sigaa.ufpb.br/publico/processo-seletivo/editais/49486797",
+      "status": "erro",
+      "changed": false,
+      "digest": null,
+      "titles": [],
+      "error": "Conteudo nao verificavel; possivel pagina dinamica ou bloqueio"
+    },
+    {
+      "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticiasGerais.jsf?id=1931&lc=pt_BR",
+      "status": "verificado",
+      "changed": false,
+      "digest": "65e96abf192b095368c7b4d447f5f9543c8cd621baf30e965aedc2a8f80ed3f7",
+      "titles": [
+        {
+          "title": "CONVOCAÇÃO DE DISCENTES PARA IMPLANTAÇÃO DE BOLSAS CAPES-DS 2026/2027",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=477508573"
+        },
+        {
+          "title": "EDITAL DE SELEÇÃO DE MESTRADO - 2018",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=92911075"
+        },
+        {
+          "title": "EDITAL DE SELEÇÃO DE MESTRADO - 2018 - RETIFICADO",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=93300952"
+        },
+        {
+          "title": "EDITAL PPGDH 03/2025 - SELEÇÃO DE BOLSISTAS DE MESTRADO",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=421921118"
+        },
+        {
+          "title": "EDITAL PPGDH 06/2026 (SELEÇÃO DE BOLSISTAS DE MESTRADO) - RESULTADO FINAL",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=477508572"
+        },
+        {
+          "title": "EDITAL PPGDH 06/2026 - SELEÇÃO DE BOLSISTAS DE MESTRADO",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=475912625"
+        },
+        {
+          "title": "EXPECTATIVA DE RESPOSTA PARA A PROVA ESCRITA - SELEÇÃO MESTRADO 2018",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=98236540"
+        },
+        {
+          "title": "Edital 003/2019 - Seleção de Mestrado - PPGDH",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=126629416"
+        },
+        {
+          "title": "ISENÇÃO DA TAXA DE INSCRIÇÃO - SELEÇÃO DE MESTRADO",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=126629415"
+        },
+        {
+          "title": "LISTA DE DEFERIMENTO DOS PEDIDOS DE ISENÇÃO DA TAXA DE INSCRIÇÃO - MESTRADO 2019",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=127858023"
+        },
+        {
+          "title": "LISTA DE PEDIDOS DE ISENÇÃO DA TAXA DE INSCRIÇÃO - MESTRADO 2019",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=127858022"
+        },
+        {
+          "title": "LOCAIS DE PROVA - PROVA ESCRITA - SELEÇÃO MESTRADO 2018",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=97889654"
+        },
+        {
+          "title": "PROCESSO SELETIVO 2027: EDITAL PUBLICADO !",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=494732021"
+        },
+        {
+          "title": "RESULTADO DA DEFESA DOS PROJETOS DE PESQUISA - SELEÇÃO DE MESTRADO 2018",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=100694043"
+        },
+        {
+          "title": "RESULTADO DA HOMOLOGAÇÃO DE INSCRIÇÃO - SELEÇÃO DE MESTRADO 2018",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=97427962"
+        },
+        {
+          "title": "RESULTADO FINAL - SELEÇÃO MESTRADO 2019 - PPGDH",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=137583792"
+        },
+        {
+          "title": "RETIFICAÇÃO DA EXPECTATIVA DE RESPOSTA PARA A PROVA ESCRITA - MESTRADO 2018",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=98357740"
+        },
+        {
+          "title": "Retificação do Edital 003/2019 - Seleção de Mestrado PPGDH/CCHLA",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=127858024"
+        },
+        {
+          "title": "SELEÇÃO MESTRADO 2018 - RESULTADO FINAL",
+          "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=101374680"
+        }
+      ],
+      "baseline": true
+    }
+  ]
 }
