@@ -1,7 +1,7 @@
 {
   "schema": "horizonte-monitor-v2",
-  "checked_at": "2026-12-09T06:35:45.500613+00:00",
-  "last_successful": "2026-12-09T06:35:45.500613+00:00",
+  "checked_at": "2026-12-09T06:36:40.536051+00:00",
+  "last_successful": "2026-12-09T06:36:40.536051+00:00",
   "status": "verificado",
   "message": "Edital 10/2026 validado diretamente na API oficial, seu PDF por SHA-256, avisos, ofertas e notícias.",
   "sources": [
@@ -13,7 +13,7 @@
       "digest": "536bd98fb476b87558d096e6aae7d8be17e8cc68272355c131bdff37ae7e5739",
       "required": true,
       "bytes": 8540,
-      "baseline": true
+      "baseline": false
     },
     {
       "id": "avisos_edital_api",
@@ -23,7 +23,7 @@
       "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "required": true,
       "bytes": 2,
-      "baseline": true
+      "baseline": false
     },
     {
       "id": "ofertas_api",
@@ -33,7 +33,7 @@
       "digest": "6c210efadc831367ec5f36c84dba2bd1dfe15045a81564170241669f92001adb",
       "required": true,
       "bytes": 1418,
-      "baseline": true
+      "baseline": false
     },
     {
       "id": "noticias_programa",
@@ -43,7 +43,6 @@
       "digest": "d8c3394db63c95215c1a204b1a55921551d87d76a5e51ed6d573db5ed307d1c4",
       "required": true,
       "bytes": 155408,
-      "baseline": true,
       "count": 1
     }
   ],
