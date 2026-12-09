@@ -1,0 +1,30 @@
+name: Arquivar tradução aberta de Ochy Curiel
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar tradução oficial, sem modificações, com hash validado
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p assets/fontes
+          curl --fail --location --retry 3 --connect-timeout 20 --max-time 120 'https://revistas.ufg.br/teoria/article/download/58979/34175/270762' --output 'assets/fontes/curiel-critica-poscolonial-UFG-2020.pdf'
+          echo 'be425477c0b024058eb2f0608cf1cc1eb23bea5afd4d373d1db809a37e145134  assets/fontes/curiel-critica-poscolonial-UFG-2020.pdf' | sha256sum -c -
+          test "$(stat -c%s 'assets/fontes/curiel-critica-poscolonial-UFG-2020.pdf')" = '319557'
+          test "$(head -c 5 'assets/fontes/curiel-critica-poscolonial-UFG-2020.pdf')" = '%PDF-'
+      - name: Publicar cópia intacta com atribuição e licença
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'assets/fontes/curiel-critica-poscolonial-UFG-2020.pdf'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Acervo: arquivar tradução acadêmica CC BY-NC-ND de Ochy Curiel'
+            git push
+          fi
