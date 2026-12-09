@@ -1,0 +1,35 @@
+name: Arquivar Quijano original licenciado
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Baixar original exato e validar SHA-256
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p assets/fontes
+          curl --fail --location --retry 3 --connect-timeout 20 --max-time 140 \
+            --user-agent 'Horizonte-PPGDH/3.11 (acervo gratuito)' \
+            'https://inegalagoas.org/wp-content/uploads/2020/04/quijano-colonialidade-do-poder.pdf' \
+            --output assets/fontes/quijano-2005-colonialidade-do-poder-INEG.pdf
+          echo '2159bf506afe91f42037a0e56fc3f70f6a95ad646f4801121ab1f62663a3e047  assets/fontes/quijano-2005-colonialidade-do-poder-INEG.pdf' | sha256sum -c -
+          test "$(stat -c%s assets/fontes/quijano-2005-colonialidade-do-poder-INEG.pdf)" = '2516464'
+          test "$(head -c 5 assets/fontes/quijano-2005-colonialidade-do-poder-INEG.pdf)" = '%PDF-'
+      - name: Publicar copia binaria intacta
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/fontes/quijano-2005-colonialidade-do-poder-INEG.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m 'Acervo: arquivar PDF original Quijano sob CC BY-NC-ND 2.0'
+            git push
+          fi
