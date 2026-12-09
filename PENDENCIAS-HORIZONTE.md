@@ -17,12 +17,13 @@
 
 ## O que falta para ligar a conexão Google
 
-- Criar/configurar um projeto no Google Cloud, ativar a Google Drive API e cadastrar um OAuth Client ID Web com a origem do site autorizado.
-- Inserir esse Client ID na Central e autenticar a conta de backup.
+- Na primeira visita ao Google Cloud, a conta dr.viniciusmesquita@gmail.com apresentou o aceite obrigatório dos Termos de Serviço. O projeto OAuth ainda não foi criado; a caixa e o botão precisam ser aceitos pelo titular.
+- Depois do aceite: criar/configurar o projeto, ativar a Google Drive API, cadastrar um OAuth Client ID Web para a origem do site e inserir o Client ID na Central para autenticar a conta de backup.
 - A planilha online é um recurso separado; o app ainda não sincroniza linhas automaticamente com ela. O Caderno de Erros offline já integra o estado preservado nos snapshots criptografados.
 
 ## Publicação e validação
 
 - O repositório de backup foi importado para `mesquita1991-backup-drdotviniciusmesq/ppgdh-2027-estudos-backup`, preservando 131 commits e as branches `main` e `feat/caderno-erros-google-bridge`.
 - A alteração com o Caderno e a ponte ainda está na branch de trabalho; a branch `main` do backup continua sendo a cópia importada.
-- A integração Google requer OAuth Client ID antes de poder autenticar. Ainda não foi feito deploy próprio no Cloudflare ou Vercel.
+- O PR #1 está aberto como rascunho: https://github.com/mesquita1991-backup-drdotviniciusmesq/ppgdh-2027-estudos-backup/pull/1.
+- A integração Google requer aceite dos Termos do Cloud pelo titular e, depois, OAuth Client ID antes de autenticar. Ainda não foi feito deploy próprio no Cloudflare ou Vercel.
