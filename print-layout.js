@@ -3,7 +3,7 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;",
 const titles=["APRESENTAÇÃO","JUSTIFICATIVA","OBJETIVOS","REFERENCIAL TEÓRICO","PERCURSO METODOLÓGICO","REFERÊNCIAS"];
 function extract(draft){
   if(typeof draft!=="string"||draft.trim().length<100)throw Error("Texto da proposta indisponível.");
-  const lines=draft.replace(/\r\n?/g,"\n").split("\n"),start=lines.findIndex((v,i)=>i>5&&/^1\.\s+APRESENTA[CÇ][AÃ]O\s*$/i.test(v.trim()));
+  const lines=draft.replace(/\r\n?/g,"\n").split("\n"),candidates=lines.map((v,i)=>/^1\.\s+APRESENTA[CÇ][AÃ]O\s*$/i.test(v.trim())?i:-1).filter(i=>i>=0),start=candidates.length?candidates[candidates.length-1]:-1;
   if(start<0)throw Error("Não foi encontrada a seção 1. APRESENTAÇÃO no rascunho.");
   const preamble=lines.slice(0,start),body=lines.slice(start);
   const sections=[];let section=null;
