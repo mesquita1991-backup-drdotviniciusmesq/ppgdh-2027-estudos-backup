@@ -1,460 +1,741 @@
 {
-  "schema": "horizonte-external-link-audit-v1",
-  "checked_at": "2026-12-09T18:01:33.884Z",
-  "method": "HTTP GET com leitura limitada a 4096 bytes; assinatura PDF verificada quando aplicável. HTTP 200/206 confirma resposta, não garante qualidade editorial, direitos de redistribuição ou autenticação em serviços.",
-  "public_urls_tested": 35,
-  "public_responding": 35,
-  "failures": 0,
-  "pdf_signature_mismatch": 0,
-  "public_links": [
-    {
-      "url": "https://inegalagoas.org/wp-content/uploads/2020/04/quijano-colonialidade-do-poder.pdf",
-      "http": 206,
-      "type": "application/pdf",
-      "final_url": "https://inegalagoas.org/wp-content/uploads/2020/04/quijano-colonialidade-do-poder.pdf",
-      "signature_pdf": true,
-      "content_length": "4096",
-      "source_files": [
-        "data.js",
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://loja.editora.unb.br/geografia/espaco-do-cidadao-5035/p",
-      "http": 200,
-      "type": "text/html; charset=utf-8",
-      "final_url": "https://loja.editora.unb.br/geografia/espaco-do-cidadao-5035/p",
-      "signature_pdf": false,
-      "content_length": "54431",
-      "source_files": [
-        "data.js"
-      ]
-    },
-    {
-      "url": "https://www.companhiadasletras.com.br/livro/9788537818893/por-um-feminismo-afro-latino-americano",
-      "http": 206,
-      "type": "text/html; charset=utf-8",
-      "final_url": "https://www.companhiadasletras.com.br/9788537818893-por-um-feminismo-afro-latino-americano-4083/p",
-      "signature_pdf": false,
-      "content_length": "4096",
-      "source_files": [
-        "data.js",
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://www.redalyc.org/pdf/1051/105115241010.pdf",
-      "http": 200,
-      "type": "application/pdf",
-      "final_url": "https://www.redalyc.org/pdf/1051/105115241010.pdf",
-      "signature_pdf": true,
-      "content_length": "2710133",
-      "source_files": [
-        "data.js",
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://cpdel.ifcs.ufrj.br/wp-content/uploads/2020/10/Maria-Lugones-Colonialidade-e-genero.pdf",
-      "http": 206,
-      "type": "application/pdf",
-      "final_url": "https://cpdel.ifcs.ufrj.br/wp-content/uploads/2020/10/Maria-Lugones-Colonialidade-e-genero.pdf",
-      "signature_pdf": true,
-      "content_length": "4096",
-      "source_files": [
-        "data.js",
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://drive.google.com/file/d/1Xwv1sQWPIWKvvtm1wNHUOHh5DosGfpON/view",
-      "http": 200,
-      "type": "text/html; charset=utf-8",
-      "final_url": "https://drive.google.com/file/d/1Xwv1sQWPIWKvvtm1wNHUOHh5DosGfpON/view",
-      "signature_pdf": false,
-      "content_length": null,
-      "source_files": [
-        "data.js",
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://sigaa.ufpb.br/publico/processo-seletivo/editais/49486797",
-      "http": 206,
-      "type": "text/html",
-      "final_url": "https://sigaa.ufpb.br/publico/processo-seletivo/editais/49486797",
-      "signature_pdf": false,
-      "content_length": "679",
-      "source_files": [
-        "data.js",
-        "studio.js",
-        "homologacao.js",
-        "monitor-status.json",
-        "scripts/monitor_ppgdh.py"
-      ]
-    },
-    {
-      "url": "https://sig-arq.ufpb.br/arquivos/202622015321699794947f367db653a94/EDITAL_PPGDH_2027_-_VERSO_FINAL.pdf",
-      "http": 206,
-      "type": "application/pdf",
-      "final_url": "https://sig-arq.ufpb.br/arquivos/202622015321699794947f367db653a94/EDITAL_PPGDH_2027_-_VERSO_FINAL.pdf",
-      "signature_pdf": true,
-      "content_length": "4096",
-      "source_files": [
-        "data.js",
-        "monitor-status.json"
-      ]
-    },
-    {
-      "url": "https://ufpb.br/pos/ppgdh",
-      "http": 200,
-      "type": "text/html;charset=utf-8",
-      "final_url": "https://sigaa.ufpb.br/sigaa/public/programa/portal.jsf?id=1931",
-      "signature_pdf": false,
-      "content_length": "20134",
-      "source_files": [
-        "data.js"
-      ]
-    },
-    {
-      "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticiasGerais.jsf?id=1931&lc=pt_BR",
-      "http": 200,
-      "type": "text/html;charset=utf-8",
-      "final_url": "https://sigaa.ufpb.br/sigaa/public/programa/noticiasGerais.jsf?id=1931&lc=pt_BR",
-      "signature_pdf": false,
-      "content_length": null,
-      "source_files": [
-        "data.js",
-        "studio.js",
-        "monitor-status.json",
-        "scripts/monitor_ppgdh.py"
-      ]
-    },
-    {
-      "url": "https://www.edusp.com.br/livros/espaco-do-cidadao/",
-      "http": 200,
-      "type": "text/html; charset=UTF-8",
-      "final_url": "https://www.edusp.com.br/livros/espaco-do-cidadao/",
-      "signature_pdf": false,
-      "content_length": null,
-      "source_files": [
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://www.edusp.com.br/wp-content/uploads/2018/02/9788531409714.pdf",
-      "http": 206,
-      "type": "application/pdf",
-      "final_url": "https://www.edusp.com.br/wp-content/uploads/2018/02/9788531409714.pdf",
-      "signature_pdf": true,
-      "content_length": "4096",
-      "source_files": [
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://fundacaoulysses.org.br/wp-content/uploads/2022/08/1440003461-1398280172-vol-03-milton-santos-1.pdf",
-      "http": 206,
-      "type": "application/pdf",
-      "final_url": "https://fundacaoulysses.org.br/wp-content/uploads/2022/08/1440003461-1398280172-vol-03-milton-santos-1.pdf",
-      "signature_pdf": true,
-      "content_length": "4096",
-      "source_files": [
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://www.scielo.br/j/mana/a/8dCkDDv4wgsRGP9YJv9dnsK/?format=html&lang=pt",
-      "http": 200,
-      "type": "text/html; charset=utf-8",
-      "final_url": "https://www.scielo.br/j/mana/a/8dCkDDv4wgsRGP9YJv9dnsK/?format=html&lang=pt",
-      "signature_pdf": false,
-      "content_length": "87960",
-      "source_files": [
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://sites.ufpe.br/ixsimpa/wp-content/uploads/sites/146/2023/04/GONZALEZ-Lelia-Por-um-feminismo-afrolatinoamericano-Livro.pdf",
-      "http": 206,
-      "type": "application/pdf",
-      "final_url": "https://sites.ufpe.br/ixsimpa/wp-content/uploads/sites/146/2023/04/GONZALEZ-Lelia-Por-um-feminismo-afrolatinoamericano-Livro.pdf",
-      "signature_pdf": true,
-      "content_length": "4096",
-      "source_files": [
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://revistas.ufg.br/teoria/article/download/58979/34175/270762",
-      "http": 200,
-      "type": "application/pdf",
-      "final_url": "https://revistas.ufg.br/teoria/article/download/58979/34175/270762",
-      "signature_pdf": true,
-      "content_length": null,
-      "source_files": [
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://loja.editoradialetica.com/humanidades/territorios-direitos-humanos-e-diversidades-socioculturais",
-      "http": 206,
-      "type": "text/html; charset=ISO-8859-1",
-      "final_url": "https://loja.editoradialetica.com/humanidades/territorios-direitos-humanos-e-diversidades-socioculturais",
-      "signature_pdf": false,
-      "content_length": "4096",
-      "source_files": [
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://github.com/mesquita1991/ppgdh-2027-estudos",
-      "http": 206,
-      "type": "text/html; charset=utf-8",
-      "final_url": "https://github.com/mesquita1991/ppgdh-2027-estudos",
-      "signature_pdf": false,
-      "content_length": null,
-      "source_files": [
-        "app.js"
-      ]
-    },
-    {
-      "url": "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs",
-      "http": 200,
-      "type": "application/javascript; charset=utf-8",
-      "final_url": "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs",
-      "signature_pdf": false,
-      "content_length": null,
-      "source_files": [
-        "homologacao.js"
-      ]
-    },
-    {
-      "url": "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs",
-      "http": 200,
-      "type": "application/javascript; charset=utf-8",
-      "final_url": "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs",
-      "signature_pdf": false,
-      "content_length": null,
-      "source_files": [
-        "homologacao.js"
-      ]
-    },
-    {
-      "url": "https://github.com/mesquita1991/ppgdh-2027-estudos/actions/workflows/monitor-ppgdh.yml",
-      "http": 206,
-      "type": "text/html; charset=utf-8",
-      "final_url": "https://github.com/mesquita1991/ppgdh-2027-estudos/actions/workflows/monitor-ppgdh.yml",
-      "signature_pdf": false,
-      "content_length": null,
-      "source_files": [
-        "homologacao.js"
-      ]
-    },
-    {
-      "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797",
-      "http": 200,
-      "type": "application/json",
-      "final_url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797",
-      "signature_pdf": false,
-      "content_length": null,
-      "source_files": [
-        "monitor-status.json",
-        "scripts/monitor_ppgdh.py"
-      ]
-    },
-    {
-      "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/noticias",
-      "http": 200,
-      "type": "application/json",
-      "final_url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/noticias",
-      "signature_pdf": false,
-      "content_length": null,
-      "source_files": [
-        "monitor-status.json"
-      ]
-    },
-    {
-      "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/ofertas",
-      "http": 200,
-      "type": "application/json",
-      "final_url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/ofertas",
-      "signature_pdf": false,
-      "content_length": null,
-      "source_files": [
-        "monitor-status.json"
-      ]
-    },
-    {
-      "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=494732021",
-      "http": 200,
-      "type": "text/html;charset=utf-8",
-      "final_url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=494732021",
-      "signature_pdf": false,
-      "content_length": null,
-      "source_files": [
-        "monitor-status.json"
-      ]
-    },
-    {
-      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2008.zip",
-      "http": 206,
-      "type": "application/zip",
-      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2008.zip",
-      "signature_pdf": false,
-      "content_length": "4096",
-      "source_files": [
-        "dados-eleitorais-verificados.json"
-      ]
-    },
-    {
-      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2008.zip",
-      "http": 206,
-      "type": "application/zip",
-      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2008.zip",
-      "signature_pdf": false,
-      "content_length": "4096",
-      "source_files": [
-        "dados-eleitorais-verificados.json"
-      ]
-    },
-    {
-      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2012.zip",
-      "http": 206,
-      "type": "application/zip",
-      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2012.zip",
-      "signature_pdf": false,
-      "content_length": "4096",
-      "source_files": [
-        "dados-eleitorais-verificados.json"
-      ]
-    },
-    {
-      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2012.zip",
-      "http": 206,
-      "type": "application/zip",
-      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2012.zip",
-      "signature_pdf": false,
-      "content_length": "4096",
-      "source_files": [
-        "dados-eleitorais-verificados.json"
-      ]
-    },
-    {
-      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2016.zip",
-      "http": 206,
-      "type": "application/zip",
-      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2016.zip",
-      "signature_pdf": false,
-      "content_length": "4096",
-      "source_files": [
-        "dados-eleitorais-verificados.json"
-      ]
-    },
-    {
-      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2016.zip",
-      "http": 206,
-      "type": "application/zip",
-      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2016.zip",
-      "signature_pdf": false,
-      "content_length": "4096",
-      "source_files": [
-        "dados-eleitorais-verificados.json"
-      ]
-    },
-    {
-      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2020.zip",
-      "http": 206,
-      "type": "application/zip",
-      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2020.zip",
-      "signature_pdf": false,
-      "content_length": "4096",
-      "source_files": [
-        "dados-eleitorais-verificados.json"
-      ]
-    },
-    {
-      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2020.zip",
-      "http": 206,
-      "type": "application/zip",
-      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2020.zip",
-      "signature_pdf": false,
-      "content_length": "4096",
-      "source_files": [
-        "dados-eleitorais-verificados.json"
-      ]
-    },
-    {
-      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2024.zip",
-      "http": 206,
-      "type": "application/zip",
-      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2024.zip",
-      "signature_pdf": false,
-      "content_length": "4096",
-      "source_files": [
-        "dados-eleitorais-verificados.json"
-      ]
-    },
-    {
-      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2024.zip",
-      "http": 206,
-      "type": "application/zip",
-      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2024.zip",
-      "signature_pdf": false,
-      "content_length": "4096",
-      "source_files": [
-        "dados-eleitorais-verificados.json"
-      ]
-    }
-  ],
-  "functional_service_urls_not_tested": [
+  "schema": "horizonte-link-audit-v3.12.0",
+  "checked_at": "2026-12-09T18:19:58.605885+00:00",
+  "source": "All text files in current GitHub main branch; encrypted and binary files excluded",
+  "unique_urls": 49,
+  "reachable": 43,
+  "auth_required": 5,
+  "failures": [
     {
       "url": "https://mesquita1991.github.io",
-      "reason": "Endpoint de API/autenticação ou URL do próprio site; exige teste funcional com permissões, não simples GET"
-    },
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "studio.js"
+      ],
+      "category": "Public document/site",
+      "status": 404,
+      "method": "GET",
+      "final_url": null,
+      "mime": null,
+      "pdf_signature": null,
+      "error": "HTTP 404"
+    }
+  ],
+  "links": [
     {
       "url": "https://accounts.google.com/gsi/client",
-      "reason": "Endpoint de API/autenticação ou URL do próprio site; exige teste funcional com permissões, não simples GET"
-    },
-    {
-      "url": "https://www.googleapis.com/auth/drive.appdata",
-      "reason": "Endpoint de API/autenticação ou URL do próprio site; exige teste funcional com permissões, não simples GET"
-    },
-    {
-      "url": "https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id",
-      "reason": "Endpoint de API/autenticação ou URL do próprio site; exige teste funcional com permissões, não simples GET"
-    },
-    {
-      "url": "https://www.googleapis.com/drive/v3/files?",
-      "reason": "Endpoint de API/autenticação ou URL do próprio site; exige teste funcional com permissões, não simples GET"
-    },
-    {
-      "url": "https://www.googleapis.com/drive/v3/files/",
-      "reason": "Endpoint de API/autenticação ou URL do próprio site; exige teste funcional com permissões, não simples GET"
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "studio.js"
+      ],
+      "category": "API/OAuth auth-required",
+      "status": "requires_credentials",
+      "method": "not executed",
+      "final_url": null,
+      "mime": null,
+      "pdf_signature": null,
+      "reason": "Auth-dependent OAuth/API endpoint, not a freely downloadable document"
     },
     {
       "url": "https://api.github.com/repos/mesquita1991/ppgdh-2027-estudos/actions/workflows/monitor-ppgdh.yml/runs?event=schedule&per_page=1",
-      "reason": "Endpoint de API/autenticação ou URL do próprio site; exige teste funcional com permissões, não simples GET"
-    }
-  ],
-  "email_links_unverified": [
-    "mailto:ppgdhufpb2027@gmail.com"
-  ],
-  "archived_local_files": [
-    {
-      "path": "assets/fontes/quijano-2005-colonialidade-do-poder-INEG.pdf",
-      "origin": "https://inegalagoas.org/wp-content/uploads/2020/04/quijano-colonialidade-do-poder.pdf",
-      "sha256": "2159bf506afe91f42037a0e56fc3f70f6a95ad646f4801121ab1f62663a3e047",
-      "bytes": 2516464,
-      "license": "CC BY-NC-ND 2.0; copy unchanged, noncommercial"
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "homologacao.js"
+      ],
+      "category": "GitHub API",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://api.github.com/repos/mesquita1991/ppgdh-2027-estudos/actions/workflows/monitor-ppgdh.yml/runs?event=schedule&per_page=1",
+      "mime": "application/json; charset=utf-8",
+      "pdf_signature": null,
+      "content_length": "13574"
     },
     {
-      "path": "assets/fontes/edital-10-ppgdh-2026-original-consulta-2026-12-09.pdf",
-      "origin": "https://sig-arq.ufpb.br/arquivos/202622015321699794947f367db653a94/EDITAL_PPGDH_2027_-_VERSO_FINAL.pdf",
-      "sha256": "08083519bec9a321b17f7983d6df2e389c8efdab1453c137c83d6c59bfd2e6c5",
-      "bytes": 674660,
-      "remark": "dated non-authoritative snapshot; check SIGAA for revisions"
+      "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "monitor-status.json",
+        "scripts/monitor_ppgdh.py"
+      ],
+      "category": "UFPB official",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797",
+      "mime": "application/json",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/noticias",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "monitor-status.json"
+      ],
+      "category": "UFPB official",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/noticias",
+      "mime": "application/json",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/ofertas",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "monitor-status.json"
+      ],
+      "category": "UFPB official",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://api.ufpb.br/sigaa/processo-seletivo/publico/editais/49486797/ofertas",
+      "mime": "application/json",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2008.zip",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "dados-eleitorais-verificados.json"
+      ],
+      "category": "TSE ZIP archive",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2008.zip",
+      "mime": "application/zip",
+      "pdf_signature": null,
+      "content_length": "86953836"
+    },
+    {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2012.zip",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "dados-eleitorais-verificados.json"
+      ],
+      "category": "TSE ZIP archive",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2012.zip",
+      "mime": "application/zip",
+      "pdf_signature": null,
+      "content_length": "116046656"
+    },
+    {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2016.zip",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "dados-eleitorais-verificados.json"
+      ],
+      "category": "TSE ZIP archive",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2016.zip",
+      "mime": "application/zip",
+      "pdf_signature": null,
+      "content_length": "140136131"
+    },
+    {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2020.zip",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "dados-eleitorais-verificados.json"
+      ],
+      "category": "TSE ZIP archive",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2020.zip",
+      "mime": "application/zip",
+      "pdf_signature": null,
+      "content_length": "85384126"
+    },
+    {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2024.zip",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "dados-eleitorais-verificados.json"
+      ],
+      "category": "TSE ZIP archive",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2024.zip",
+      "mime": "application/zip",
+      "pdf_signature": null,
+      "content_length": "78531905"
+    },
+    {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2008.zip",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "dados-eleitorais-verificados.json"
+      ],
+      "category": "TSE ZIP archive",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2008.zip",
+      "mime": "application/zip",
+      "pdf_signature": null,
+      "content_length": "409923"
+    },
+    {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2012.zip",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "dados-eleitorais-verificados.json"
+      ],
+      "category": "TSE ZIP archive",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2012.zip",
+      "mime": "application/zip",
+      "pdf_signature": null,
+      "content_length": "410205"
+    },
+    {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2016.zip",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "dados-eleitorais-verificados.json"
+      ],
+      "category": "TSE ZIP archive",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2016.zip",
+      "mime": "application/zip",
+      "pdf_signature": null,
+      "content_length": "514377"
+    },
+    {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2020.zip",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "dados-eleitorais-verificados.json"
+      ],
+      "category": "TSE ZIP archive",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2020.zip",
+      "mime": "application/zip",
+      "pdf_signature": null,
+      "content_length": "588731"
+    },
+    {
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2024.zip",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "dados-eleitorais-verificados.json"
+      ],
+      "category": "TSE ZIP archive",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2024.zip",
+      "mime": "application/zip",
+      "pdf_signature": null,
+      "content_length": "579543"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "homologacao.js"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs",
+      "mime": "application/javascript; charset=utf-8",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "homologacao.js"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs",
+      "mime": "application/javascript; charset=utf-8",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://cpdel.ifcs.ufrj.br/wp-content/uploads/2020/10/Maria-Lugones-Colonialidade-e-genero.pdf",
+      "source_files": [
+        "app.js",
+        "auditoria-links-2026-12-09.json",
+        "data.js"
+      ],
+      "category": "Public document/site",
+      "status": 206,
+      "method": "GET",
+      "final_url": "https://cpdel.ifcs.ufrj.br/wp-content/uploads/2020/10/Maria-Lugones-Colonialidade-e-genero.pdf",
+      "mime": "application/pdf",
+      "pdf_signature": true,
+      "content_length": "4096"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "source_files": [
+        "assets/fontes/README.md"
+      ],
+      "category": "License terms",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "mime": "text/html",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source_files": [
+        "assets/fontes/README.md"
+      ],
+      "category": "License terms",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "mime": "text/html",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://dadosabertos.tse.jus.br/",
+      "source_files": [
+        "project-default.js"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://dadosabertos.tse.jus.br/",
+      "mime": "text/html; charset=utf-8",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://drive.google.com/file/d/1Xwv1sQWPIWKvvtm1wNHUOHh5DosGfpON/view",
+      "source_files": [
+        "app.js",
+        "auditoria-links-2026-12-09.json",
+        "data.js"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://drive.google.com/file/d/1Xwv1sQWPIWKvvtm1wNHUOHh5DosGfpON/view",
+      "mime": "text/html; charset=utf-8",
+      "pdf_signature": null,
+      "content_length": "0"
+    },
+    {
+      "url": "https://dspace.sti.ufcg.edu.br/handle/riufcg/36548",
+      "source_files": [
+        "project-default.js"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://dspace.sti.ufcg.edu.br/handle/riufcg/36548",
+      "mime": "text/html;charset=UTF-8",
+      "pdf_signature": null,
+      "content_length": "30258"
+    },
+    {
+      "url": "https://fundacaoulysses.org.br/wp-content/uploads/2022/08/1440003461-1398280172-vol-03-milton-santos-1.pdf",
+      "source_files": [
+        "app.js",
+        "auditoria-links-2026-12-09.json",
+        "data.js"
+      ],
+      "category": "Public document/site",
+      "status": 206,
+      "method": "GET",
+      "final_url": "https://fundacaoulysses.org.br/wp-content/uploads/2022/08/1440003461-1398280172-vol-03-milton-santos-1.pdf",
+      "mime": "application/pdf",
+      "pdf_signature": true,
+      "content_length": "4096"
+    },
+    {
+      "url": "https://github.com/mesquita1991/ppgdh-2027-estudos",
+      "source_files": [
+        "app.js",
+        "auditoria-links-2026-12-09.json"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://github.com/mesquita1991/ppgdh-2027-estudos",
+      "mime": "text/html; charset=utf-8",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://github.com/mesquita1991/ppgdh-2027-estudos/actions/workflows/monitor-ppgdh.yml",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "homologacao.js"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://github.com/mesquita1991/ppgdh-2027-estudos/actions/workflows/monitor-ppgdh.yml",
+      "mime": "text/html; charset=utf-8",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://inegalagoas.org/wp-content/uploads/2020/04/quijano-colonialidade-do-poder.pdf",
+      "source_files": [
+        ".github/workflows/arquivar-quijano.yml",
+        "assets/fontes/README.md",
+        "auditoria-links-2026-12-09.json",
+        "data.js"
+      ],
+      "category": "Public document/site",
+      "status": 206,
+      "method": "GET",
+      "final_url": "https://inegalagoas.org/wp-content/uploads/2020/04/quijano-colonialidade-do-poder.pdf",
+      "mime": "application/pdf",
+      "pdf_signature": true,
+      "content_length": "4096"
+    },
+    {
+      "url": "https://loja.editora.unb.br/geografia/espaco-do-cidadao-5035/p",
+      "source_files": [
+        "auditoria-links-2026-12-09.json"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://loja.editora.unb.br/geografia/espaco-do-cidadao-5035/p",
+      "mime": "text/html; charset=utf-8",
+      "pdf_signature": null,
+      "content_length": "54458"
+    },
+    {
+      "url": "https://loja.editoradialetica.com/humanidades/territorios-direitos-humanos-e-diversidades-socioculturais",
+      "source_files": [
+        "app.js",
+        "auditoria-links-2026-12-09.json"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://loja.editoradialetica.com/humanidades/territorios-direitos-humanos-e-diversidades-socioculturais",
+      "mime": "text/html; charset=ISO-8859-1",
+      "pdf_signature": null,
+      "content_length": "179784"
+    },
+    {
+      "url": "https://mesquita1991.github.io",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "studio.js"
+      ],
+      "category": "Public document/site",
+      "status": 404,
+      "method": "GET",
+      "final_url": null,
+      "mime": null,
+      "pdf_signature": null,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://revistas.ufg.br/teoria/article/download/58979/34175/270762",
+      "source_files": [
+        ".github/workflows/arquivar-curiel.yml",
+        "app.js",
+        "assets/fontes/README.md",
+        "auditoria-links-2026-12-09.json",
+        "data.js"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "GET",
+      "final_url": "https://revistas.ufg.br/teoria/article/download/58979/34175/270762",
+      "mime": "application/pdf",
+      "pdf_signature": true,
+      "content_length": null
+    },
+    {
+      "url": "https://revistas.ufg.br/teoria/article/view/58979",
+      "source_files": [
+        "assets/fontes/README.md"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://revistas.ufg.br/teoria/article/view/58979",
+      "mime": "text/html; charset=utf-8",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://sig-arq.ufpb.br/arquivos/202622015321699794947f367db653a94/EDITAL_PPGDH_2027_-_VERSO_FINAL.pdf",
+      "source_files": [
+        ".github/workflows/arquivar-edital.yml",
+        "assets/fontes/README.md",
+        "auditoria-links-2026-12-09.json",
+        "data.js",
+        "monitor-status.json"
+      ],
+      "category": "UFPB official",
+      "status": 206,
+      "method": "GET",
+      "final_url": "https://sig-arq.ufpb.br/arquivos/202622015321699794947f367db653a94/EDITAL_PPGDH_2027_-_VERSO_FINAL.pdf",
+      "mime": "application/pdf",
+      "pdf_signature": true,
+      "content_length": "4096"
+    },
+    {
+      "url": "https://sigaa.ufpb.br/publico/processo-seletivo/editais/49486797",
+      "source_files": [
+        "assets/fontes/README.md",
+        "auditoria-links-2026-12-09.json",
+        "data.js",
+        "homologacao.js",
+        "monitor-status.json",
+        "scripts/monitor_alerts.py",
+        "scripts/monitor_ppgdh.py",
+        "studio.js"
+      ],
+      "category": "UFPB official",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://sigaa.ufpb.br/publico/processo-seletivo/editais/49486797",
+      "mime": "text/html",
+      "pdf_signature": null,
+      "content_length": "679"
+    },
+    {
+      "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticiasGerais.jsf?id=1931&lc=pt_BR",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "data.js",
+        "monitor-status.json",
+        "scripts/monitor_ppgdh.py",
+        "studio.js"
+      ],
+      "category": "UFPB official",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://sigaa.ufpb.br/sigaa/public/programa/noticiasGerais.jsf?id=1931&lc=pt_BR",
+      "mime": "text/html;charset=utf-8",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=494732021",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "monitor-status.json"
+      ],
+      "category": "UFPB official",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://sigaa.ufpb.br/sigaa/public/programa/noticias_desc.jsf?lc=pt_BR&id=1931&noticia=494732021",
+      "mime": "text/html;charset=utf-8",
+      "pdf_signature": null,
+      "content_length": "12445"
+    },
+    {
+      "url": "https://sigaa.ufpb.br/sigaa/public/programa/portal.jsf?id=1931",
+      "source_files": [
+        "auditoria-links-2026-12-09.json"
+      ],
+      "category": "UFPB official",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://sigaa.ufpb.br/sigaa/public/programa/portal.jsf?id=1931",
+      "mime": "text/html;charset=utf-8",
+      "pdf_signature": null,
+      "content_length": "20134"
+    },
+    {
+      "url": "https://sites.ufpe.br/ixsimpa/wp-content/uploads/sites/146/2023/04/GONZALEZ-Lelia-Por-um-feminismo-afrolatinoamericano-Livro.pdf",
+      "source_files": [
+        "app.js",
+        "auditoria-links-2026-12-09.json",
+        "data.js"
+      ],
+      "category": "Public document/site",
+      "status": 206,
+      "method": "GET",
+      "final_url": "https://sites.ufpe.br/ixsimpa/wp-content/uploads/sites/146/2023/04/GONZALEZ-Lelia-Por-um-feminismo-afrolatinoamericano-Livro.pdf",
+      "mime": "application/pdf",
+      "pdf_signature": true,
+      "content_length": "4096"
+    },
+    {
+      "url": "https://ufpb.br/pos/ppgdh",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "data.js"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://sigaa.ufpb.br/sigaa/public/programa/portal.jsf?id=1931",
+      "mime": "text/html;charset=utf-8",
+      "pdf_signature": null,
+      "content_length": "20134"
+    },
+    {
+      "url": "https://www.companhiadasletras.com.br/9788537818893-por-um-feminismo-afro-latino-americano-4083/p",
+      "source_files": [
+        "auditoria-links-2026-12-09.json"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://www.companhiadasletras.com.br/9788537818893-por-um-feminismo-afro-latino-americano-4083/p",
+      "mime": "text/html; charset=utf-8",
+      "pdf_signature": null,
+      "content_length": "90204"
+    },
+    {
+      "url": "https://www.companhiadasletras.com.br/livro/9788537818893/por-um-feminismo-afro-latino-americano",
+      "source_files": [
+        "app.js",
+        "auditoria-links-2026-12-09.json"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://www.companhiadasletras.com.br/9788537818893-por-um-feminismo-afro-latino-americano-4083/p",
+      "mime": "text/html; charset=utf-8",
+      "pdf_signature": null,
+      "content_length": "90204"
+    },
+    {
+      "url": "https://www.edusp.com.br/livros/espaco-do-cidadao/",
+      "source_files": [
+        "app.js",
+        "auditoria-links-2026-12-09.json"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://www.edusp.com.br/livros/espaco-do-cidadao/",
+      "mime": "text/html; charset=UTF-8",
+      "pdf_signature": null,
+      "content_length": null
+    },
+    {
+      "url": "https://www.edusp.com.br/wp-content/uploads/2018/02/9788531409714.pdf",
+      "source_files": [
+        "app.js",
+        "auditoria-links-2026-12-09.json"
+      ],
+      "category": "Public document/site",
+      "status": 206,
+      "method": "GET",
+      "final_url": "https://www.edusp.com.br/wp-content/uploads/2018/02/9788531409714.pdf",
+      "mime": "application/pdf",
+      "pdf_signature": true,
+      "content_length": "4096"
+    },
+    {
+      "url": "https://www.googleapis.com/auth/drive.appdata",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "studio.js"
+      ],
+      "category": "API/OAuth auth-required",
+      "status": "requires_credentials",
+      "method": "not executed",
+      "final_url": null,
+      "mime": null,
+      "pdf_signature": null,
+      "reason": "Auth-dependent OAuth/API endpoint, not a freely downloadable document"
+    },
+    {
+      "url": "https://www.googleapis.com/drive/v3/files/",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "studio.js"
+      ],
+      "category": "API/OAuth auth-required",
+      "status": "requires_credentials",
+      "method": "not executed",
+      "final_url": null,
+      "mime": null,
+      "pdf_signature": null,
+      "reason": "Auth-dependent OAuth/API endpoint, not a freely downloadable document"
+    },
+    {
+      "url": "https://www.googleapis.com/drive/v3/files?",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "studio.js"
+      ],
+      "category": "API/OAuth auth-required",
+      "status": "requires_credentials",
+      "method": "not executed",
+      "final_url": null,
+      "mime": null,
+      "pdf_signature": null,
+      "reason": "Auth-dependent OAuth/API endpoint, not a freely downloadable document"
+    },
+    {
+      "url": "https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id",
+      "source_files": [
+        "auditoria-links-2026-12-09.json",
+        "studio.js"
+      ],
+      "category": "API/OAuth auth-required",
+      "status": "requires_credentials",
+      "method": "not executed",
+      "final_url": null,
+      "mime": null,
+      "pdf_signature": null,
+      "reason": "Auth-dependent OAuth/API endpoint, not a freely downloadable document"
+    },
+    {
+      "url": "https://www.redalyc.org/pdf/1051/105115241010.pdf",
+      "source_files": [
+        "app.js",
+        "auditoria-links-2026-12-09.json"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "GET",
+      "final_url": "https://www.redalyc.org/pdf/1051/105115241010.pdf",
+      "mime": "application/pdf",
+      "pdf_signature": true,
+      "content_length": "2710133"
+    },
+    {
+      "url": "https://www.scielo.br/j/mana/a/8dCkDDv4wgsRGP9YJv9dnsK/?format=html&lang=pt",
+      "source_files": [
+        "app.js",
+        "auditoria-links-2026-12-09.json"
+      ],
+      "category": "Public document/site",
+      "status": 200,
+      "method": "HEAD",
+      "final_url": "https://www.scielo.br/j/mana/a/8dCkDDv4wgsRGP9YJv9dnsK/?format=html&lang=pt",
+      "mime": "text/html; charset=utf-8",
+      "pdf_signature": null,
+      "content_length": "87960"
     }
   ],
-  "redistribution_scope": "Only exact Quijano original under declared CC BY-NC-ND 2.0 and official public edital were mirrored. Other third-party works remain linked at source until redistribution rights are established."
+  "rights_summary": "Three files mirrored with explicit permission: Quijano (CC BY-NC-ND 2.0), Curiel Portuguese UFG translation (CC BY-NC-ND 4.0), and public official UFPB edital. All other copyrighted works remain on their source hosts; operational OAuth and TSE ZIP endpoints are not book downloads.",
+  "local": [
+    {
+      "file": "assets/fontes/quijano-2005-colonialidade-do-poder-INEG.pdf",
+      "sha256": "2159bf506afe91f42037a0e56fc3f70f6a95ad646f4801121ab1f62663a3e047"
+    },
+    {
+      "file": "assets/fontes/curiel-critica-poscolonial-UFG-2020.pdf",
+      "sha256": "be425477c0b024058eb2f0608cf1cc1eb23bea5afd4d373d1db809a37e145134"
+    },
+    {
+      "file": "assets/fontes/edital-10-ppgdh-2026-original-consulta-2026-12-09.pdf",
+      "sha256": "08083519bec9a321b17f7983d6df2e389c8efdab1453c137c83d6c59bfd2e6c5"
+    }
+  ]
 }
