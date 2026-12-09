@@ -21,3 +21,23 @@ Para usos comerciais ou criação de obras derivadas, obtenha autorização do t
 - **Arquivo espelhado:** `edital-10-ppgdh-2026-original-consulta-2026-12-09.pdf`.
 - **Integridade:** 674.660 bytes, SHA-256 `08083519bec9a321b17f7983d6df2e389c8efdab1453c137c83d6c59bfd2e6c5`. A cópia não foi editada.
 - **Atenção:** o arquivo é apenas uma *fotografia da versão oficial consultada*. Retificações e novos comunicados posteriores **devem ser verificados no SIGAA**, que permanece a fonte normativa. O site não certifica ausência de retificações.
+
+## Tradução portuguesa de Ochy Curiel — UFG, 2020
+
+- **Texto:** “Crítica pós-colonial a partir das práticas políticas do feminismo antirracista”. Autora: Ochy Curiel; tradutora: Lídia Maria de Abreu Generoso. *Revista de Teoria da História*, v. 22, n. 2, p. 231–245 (publicação digital de 2020).
+- **Página institucional e licença explícita:** https://revistas.ufg.br/teoria/article/view/58979
+- **Arquivo oficial original:** https://revistas.ufg.br/teoria/article/download/58979/34175/270762
+- **Licença declarada no periódico:** [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Atribuição, utilização não comercial e proibição de versões derivadas. A cópia não foi modificada.
+- **Espelho local:** `curiel-critica-poscolonial-UFG-2020.pdf`, 319.557 bytes. SHA-256: `be425477c0b024058eb2f0608cf1cc1eb23bea5afd4d373d1db809a37e145134`.
+- **Observação bibliográfica importante:** esta tradução publicada em 2020 não demonstra equivalência à edição de 2012 citada no edital. O Horizonte não a apresenta como edição idêntica.
+
+## Demais referências e direitos de redistribuição
+
+Uma obra disponível para leitura na web **não** está automaticamente licenciada para espelhamento em outro domínio.
+
+- **Milton Santos — O espaço do cidadão:** disponibilização autorizada dos herdeiros à Fundação Ulysses Guimarães em coletânea de 2013, diferente da edição de 2007. A cessão para a Fundação não foi interpretada como permissão para reproduzir a coletânea no GitHub. **Um único link para o PDF na origem**.
+- **Lélia Gonzalez — Por um feminismo afro-latino-americano:** livro comercial Zahar 2020; direitos da edição reservados. O PDF acessível na UFPE pode ser aberto por seu endereço de origem, mas **não foi republicado**.
+- **María Lugones — Colonialidade e gênero:** tradução publicada em arquivo público do CPDEL/UFRJ; a licença de espelhamento e a equivalência editorial à edição de 2019 não foram comprovadas. **Um único link na origem**.
+- **Marques & Rocha — Territórios, direitos humanos e diversidades socioculturais:** exemplar do Drive indicado como referência no edital; direito de redistribuição pública em terceiro domínio não demonstrado. **Um único link no Drive**.
+
+Os endpoints do SIGAA, notícias, GitHub, TSE e APIs de autenticação são serviços e *não* materiais bibliográficos arquiváveis. Os links públicos são verificados no inventário `auditoria-links-2026-12-09.json`.
