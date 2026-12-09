@@ -2,8 +2,8 @@
 
 Portal independente e estático de preparação ao PPGDH 2027.
 
-## Backup completo
+## Central de arquivos
 
-A cópia ZIP disponível em `assets/backups/` reúne os arquivos publicados, os materiais arquivados, os dados do projeto e os scripts/workflows do repositório no momento da versão indicada. Não inclui o histórico interno do Git nem dados locais salvos no navegador de cada usuário.
+Recebimento, edição local, encaminhamento, importação e geração de arquivos foram reunidos em `central.html`. Os módulos preservam suas áreas de edição e direcionam as operações de arquivo à Central.
 
-O progresso de estudo permanece no navegador e não é enviado ao servidor. O kit pessoal e os dados individuais não fazem parte deste repositório.
+Os dados continuam locais ao navegador. A Central usa IndexedDB para arquivos recebidos e mantém cópias dos estados anteriores antes de restaurações. O ZIP público em `assets/backups/` contém os arquivos do site, não o progresso pessoal dos usuários.

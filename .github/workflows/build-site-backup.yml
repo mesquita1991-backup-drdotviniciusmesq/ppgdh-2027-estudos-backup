@@ -1,0 +1,44 @@
+name: Build complete site backup
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - assets/backups/**
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build archive and commit it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PYCODE'
+          from pathlib import Path
+          import hashlib, subprocess, zipfile
+          version = "4.0.0"
+          out = Path("assets/backups/horizonte-ppgdh-2027-backup-v" + version + ".zip")
+          out.parent.mkdir(parents=True, exist_ok=True)
+          excluded = {".git", ".github/workflows/build-site-backup.yml"}
+          with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+              for p in sorted(Path(".").rglob("*")):
+                  if not p.is_file() or any(part in excluded for part in p.parts):
+                      continue
+                  if p.as_posix().startswith("assets/backups/"):
+                      continue
+                  z.write(p, p.as_posix())
+              z.writestr("BACKUP-INFO.txt", "Horizonte PPGDH 2027 v4.0.0\nBackup completo do conteúdo versionado do site.\nGerado automaticamente por GitHub Actions.\n")
+          digest = hashlib.sha256(out.read_bytes()).hexdigest()
+          Path(str(out) + ".sha256").write_text(digest + "  " + out.name + "\n", encoding="utf-8")
+          subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+          subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
+          subprocess.run(["git", "add", str(out), str(out) + ".sha256"], check=True)
+          subprocess.run(["git", "rm", ".github/workflows/build-site-backup.yml"], check=True)
+          subprocess.run(["git", "commit", "-m", "Add complete site backup v4.0.0"], check=True)
+          subprocess.run(["git", "push", "origin", "HEAD:main"], check=True)
+          PYCODE
