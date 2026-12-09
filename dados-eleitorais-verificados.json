@@ -1,0 +1,80 @@
+{
+  "schema": "horizonte-tse-audit-v1",
+  "municipio": "Patos",
+  "uf": "PB",
+  "sg_ue": "21172",
+  "audited_at": "2026-12-09",
+  "source": "Tribunal Superior Eleitoral — Portal de Dados Abertos",
+  "method": "Arquivos consulta_cand_<ano>_PB.csv e consulta_vagas_<ano>_PB.csv extraídos dos ZIP oficiais por HTTP Range, SHA-256 dos bytes CSV descompactados. Filtrar SG_UE=21172, CD_CARGO=13 (vereador), CD_TIPO_ELEICAO=2 (eleição ordinária), NR_TURNO=1; deduplicar SQ_CANDIDATO por eleição; sexo declarado CD_GENERO=4. Eleitas: DS_SIT_TOT_TURNO inicia por ELEITO; código MÉDIA de 2008 = eleitos por média e teve 3 homens, 0 mulheres. Vagas: QT_VAGAS ou QT_VAGA no cadastro de vagas, somente cargo 13. Não representa exercício posterior do mandato.",
+  "records": [
+    {
+      "year": 2008,
+      "candidates": 100,
+      "women": 28,
+      "elected_women": 2,
+      "seats": 11,
+      "candidates_sha256": "0fe2ea9f97e6d03c9d06c5357b522b0a0d273968122b52d47369c1d258f5c58c",
+      "vagas_sha256": "779c4e13705b83239bec911af1696abb729ec732499637f326ab8512bd53c2d5",
+      "base_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2008.zip",
+      "vagas_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2008.zip"
+    },
+    {
+      "year": 2012,
+      "candidates": 176,
+      "women": 56,
+      "elected_women": 4,
+      "seats": 13,
+      "candidates_sha256": "49e786b479f895836e292cfacb31aa55092cac3a717c437ac31c7dfaf25df546",
+      "vagas_sha256": "2365eb370a20a955c6f147861c354ee2e8065d13d3f16cc7c481989f1fc9b73a",
+      "base_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2012.zip",
+      "vagas_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2012.zip"
+    },
+    {
+      "year": 2016,
+      "candidates": 201,
+      "women": 68,
+      "elected_women": 5,
+      "seats": 17,
+      "candidates_sha256": "225791d4a618ce1af6a4481a49901dc569384560feda85d2c9d81f8f8edc538b",
+      "vagas_sha256": "fb8327c2ff30f255b4fd80767abb991b837c424d04ca89e6b35be3a9c90fef3e",
+      "base_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2016.zip",
+      "vagas_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2016.zip"
+    },
+    {
+      "year": 2020,
+      "candidates": 291,
+      "women": 98,
+      "elected_women": 3,
+      "seats": 17,
+      "candidates_sha256": "e13322c7609802bb56ba12dc9ae1b8f0b4d976fde87f03ff00f0b8332520dbe8",
+      "vagas_sha256": "c8d4b8924fb34037bce67bca127b5aec8795a36e069b64b47017550cd743691e",
+      "base_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2020.zip",
+      "vagas_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2020.zip"
+    },
+    {
+      "year": 2024,
+      "candidates": 159,
+      "women": 56,
+      "elected_women": 5,
+      "seats": 17,
+      "candidates_sha256": "7f017cb083dcff35a5a196dc255e7853589b8030a085894ce6282d33baea9b80",
+      "vagas_sha256": "67098c69910be0995049bd7ee919387d2130d881ad204e83352280cb1f6de6ca",
+      "base_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2024.zip",
+      "vagas_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_vagas/consulta_vagas_2024.zip"
+    }
+  ],
+  "totals": {
+    "candidates": 927,
+    "women": 306,
+    "elected_women": 19,
+    "seats": 75,
+    "women_pct": 33.00970873786408,
+    "elected_women_pct": 25.333333333333336,
+    "percentage_point_gap": -7.676375404530745
+  },
+  "limitations": [
+    "Revisão do TSE pode alterar arquivos; hashes documentam o snapshot de 09/12/2026.",
+    "Não houve inferência causal, contagem de posses posteriores ou aferição de representação substantiva.",
+    "Eleições suplementares foram excluídas do universo ordinário."
+  ]
+}
