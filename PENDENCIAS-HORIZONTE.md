@@ -11,4 +11,4 @@ Implementado em `app.js` na branch `feat/caderno-erros-google-bridge` e proposto
 - Não apagar, migrar ou sobrescrever o progresso local durante a conexão inicial.
 
 ## Bloqueio operacional atual
-A conexão Drive disponível está autenticada como `contato@vinicius.med.br`, enquanto o destino solicitado é `dr.viniciusmesquita@gmail.com`. Não criar arquivos nem conceder permissões na conta diferente. Retomar a criação dos documentos e a configuração da ponte após a sessão/integração Drive estar na conta correta e a autorização Google ser concluída.
+A conexão Drive disponível está autenticada como `contato@vinicius.med.br`, enquanto o destino solicitado é `dr.viniciusmesquita@gmail.com`. Não criar arquivos nem conceder permissões na conta diferente. O repositório de backup informado (`mesquita1991-backup-drdotviniciusmesq`) também não aparece nos perfis GitHub conectados. Retomar a criação dos documentos, a cópia do projeto para esse repositório e a configuração da ponte após conectar as contas corretas.
