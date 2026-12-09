@@ -13,3 +13,11 @@
 **Arquivo espelhado:** `quijano-2005-colonialidade-do-poder-INEG.pdf`. A versão de origem permanece identificada acima.
 
 Para usos comerciais ou criação de obras derivadas, obtenha autorização do titular dos direitos.
+
+## Cópia local do Edital 10/PPGDH/2026
+
+- **Origem institucional:** [SIGAA UFPB — edital nº 10/2026, ingresso em 2027](https://sigaa.ufpb.br/publico/processo-seletivo/editais/49486797).
+- **PDF original consultado em 09/12/2026:** https://sig-arq.ufpb.br/arquivos/202622015321699794947f367db653a94/EDITAL_PPGDH_2027_-_VERSO_FINAL.pdf
+- **Arquivo espelhado:** `edital-10-ppgdh-2026-original-consulta-2026-12-09.pdf`.
+- **Integridade:** 674.660 bytes, SHA-256 `08083519bec9a321b17f7983d6df2e389c8efdab1453c137c83d6c59bfd2e6c5`. A cópia não foi editada.
+- **Atenção:** o arquivo é apenas uma *fotografia da versão oficial consultada*. Retificações e novos comunicados posteriores **devem ser verificados no SIGAA**, que permanece a fonte normativa. O site não certifica ausência de retificações.
