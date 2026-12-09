@@ -23,7 +23,7 @@ jobs:
           import subprocess
           root=Path(".")
           out=root/"assets/backups/horizonte-ppgdh-2027-backup-v3.13.0.zip"
-out.parent.mkdir(parents=True,exist_ok=True)
+          out.parent.mkdir(parents=True,exist_ok=True)
           files=[]
           for p in sorted(root.rglob("*")):
               if not p.is_file():
