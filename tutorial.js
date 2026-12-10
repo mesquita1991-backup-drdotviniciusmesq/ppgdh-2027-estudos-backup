@@ -2,22 +2,22 @@
 const KEY="horizonte-tour-line3-v3",studio=location.pathname.endsWith("studio.html"),$=id=>document.getElementById(id);
 const main=[
 ["home","Painel","Veja o prazo mais próximo e as pendências. Comece pela documentação e continue a trilha de estudos.","Confira as datas, depois abra o Estúdio de projeto."],
-["calendar","Cronograma","Filtre os eventos e marque apenas aqueles efetivamente conferidos.","Prepare o calendário pela Central e verifique retificações oficiais."],
+["calendar","Cronograma","Filtre os eventos e marque apenas aqueles efetivamente conferidos.","Abra os links oficiais no cronograma e marque apenas eventos e prazos conferidos."],
 ["study","Estudos","Leia as seis referências oficiais da Linha 3 e registre tese, conceitos e páginas nos fichamentos.","Conclua a leitura antes de marcar como lido; pratique no Estúdio."],
 ["practice","Simulados","Escolha uma questão, cronometre até 180 minutos e use os quatro critérios oficiais.","O banco ampliado e o histórico ficam em Discursivas, no Estúdio."],
 ["project","Projeto","Confira aderência temática, estrutura do Anexo VII e a indicação de orientação. Abra o Estúdio para escrever.","Abra o editor diretamente; não envie o artigo identificado ao SIGAA."],
 ["curriculum","Barema","Lance evidências comprovadas de 2024–2026. Observe tetos e limites compartilhados.","A nota curricular é relativa ao maior total da linha; simulação não é classificação oficial."],
 ["documents","Inscrição","Revise todos os documentos, datas, taxa e regras de anonimização.","Não há complementação depois do encerramento. Confirme no SIGAA."],
-["files","Biblioteca","Acesse os arquivos pessoais importados e as fontes no Estúdio.","Receba, edite e encaminhe arquivos pela Central."],
-["settings","Ajustes","Alterne tema e acesse a Central de arquivos.","A Central reúne backups locais e a sincronização privada opcional."]];
+["files","Biblioteca","Consulte as referências oficiais e os materiais incluídos no Horizonte.","Use a busca para localizar um material e abra o link para leitura."],
+["settings","Ajustes","Alterne o tema e abra o Google Drive pela navegação principal.","No Drive, conecte a conta para salvar um backup ou restaurar uma versão."]];
 const work=[
 ["project","Escrita do projeto","O projeto já abre preenchido e editável, sem importação. Crie uma versão antes de grandes mudanças; as fontes pessoais permanecem no dispositivo.","Confira os nove critérios, audite anonimização e revise a paginação 10–15 antes de submeter."],
 ["cards","Flashcards","Filtre por referência, revele a resposta e classifique a dificuldade.","O intervalo seguinte é calculado automaticamente; revise os cartões vencidos."],
 ["questions","Discursivas","Escolha autor e questão, escreva, pontue pela rubrica oficial e registre a tentativa.","Use 180 minutos; o roteiro de correção não é gabarito da banca."],
 ["maps","Mapas conceituais","Abra cada conceito e registre sua relação com a obra e páginas verificadas.","Os mapas são guias de estudo; não substituem a leitura."],
-["history","Desempenho","Acompanhe as tentativas, médias e revisões em ordem temporal.","Gere o CSV pela Central. Todas as notas são autoavaliações."],
+["history","Desempenho","Acompanhe as tentativas, médias e revisões em ordem temporal.","Os dados ficam neste dispositivo e entram no próximo backup quando você o salvar no Google Drive. As notas são autoavaliações."],
 ["monitor","Edital e alertas","Confira horário e estado da última coleta, depois abra as fontes oficiais.","Falha ou ausência de coleta não significa ausência de retificações."],
-["sync","Privacidade e backup","Use a Central para receber, encaminhar, editar e gerar arquivos; a integração Google exige OAuth.","O rascunho inicial é público. Não há login obrigatório nem sincronização automática ativa."]];
+];
 const all=[...main.map(x=>({page:"index.html",item:x})),...work.map(x=>({page:"studio.html",item:x}))];
 let auto=true;try{auto=localStorage.getItem(KEY)!=="off"}catch{}let open=auto,index=0;
 const header=studio?document.querySelector(".studio header .toolbar"):document.querySelector(".top .actions"),view=$(studio?"screen":"view");if(!header||!view)return;
