@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#122b2b">
+<title>Transferir Horizonte para o Google</title>
+<style>
+:root{color-scheme:light dark;font:16px/1.55 system-ui,sans-serif;background:#f3f6f5;color:#172b2a}
+*{box-sizing:border-box}body{margin:0;padding:24px;min-height:100vh;display:grid;place-items:center}
+main{width:min(100%,620px);background:white;border:1px solid #d8e2df;border-radius:20px;padding:clamp(22px,5vw,40px);box-shadow:0 12px 40px #18333112}
+h1{font-size:clamp(1.55rem,4vw,2.1rem);line-height:1.15;margin:.35rem 0 1rem}
+p{margin:.65rem 0;color:#425452}.tag{font-size:.78rem;letter-spacing:.08em;font-weight:750;color:#246353}
+.status{margin:22px 0;padding:14px 16px;border-radius:12px;background:#edf4f2;color:#23443d}
+button{border:0;border-radius:12px;padding:15px 20px;background:#176b57;color:#fff;font:700 1rem system-ui;cursor:pointer;width:100%;margin-top:14px}
+button:disabled{opacity:.55;cursor:wait}.small{font-size:.88rem;color:#5a6967}.error{background:#fff0ed;color:#8f2e1d}.success{background:#e9f6ec;color:#205631}
+</style>
+</head>
+<body>
+<main>
+<div class="tag">HORIZONTE · GOOGLE</div>
+<h1>Levar o progresso antigo para o Google</h1>
+<p>Esta etapa única envia os dados guardados pelo Horizonte neste navegador para o arquivo privado do seu Google Drive. Não cria arquivo para baixar e não apaga nada do Horizonte antigo.</p>
+<div id="status" class="status" role="status">Verificando os dados deste navegador…</div>
+<p class="small">Serão incluídas as informações do app com prefixo Horizonte e os arquivos guardados na Caixa local. O envio só começa quando você clicar no botão.</p>
+<button id="send" disabled>Preparar transferência</button>
+<form id="post" method="post" action="https://script.google.com/macros/s/AKfycbwywiPsPOI8yNHZmniwchF0CN2i_m1IqwVjWrwdC0Kz7XJyae2rdODbZM-wB95_FHj6/exec" hidden>
+<input name="payload" id="payload">
+</form>
+</main>
+<script>
+const statusEl=document.getElementById("status"),send=document.getElementById("send");
+let keys=[],dbRecords=[],ready=false;
+function openDb(){
+ return new Promise((resolve,reject)=>{
+  const r=indexedDB.open("horizonte-central-files-v1");
+  r.onsuccess=()=>resolve(r.result);
+  r.onerror=()=>reject(r.error);
+  r.onupgradeneeded=()=>{r.transaction.abort();resolve(null)};
+ });
+}
+function allRecords(db){
+ if(!db||!db.objectStoreNames.contains("files"))return Promise.resolve([]);
+ return new Promise((resolve,reject)=>{
+  const r=db.transaction("files","readonly").objectStore("files").getAll();
+  r.onsuccess=()=>resolve(r.result||[]);r.onerror=()=>reject(r.error);
+ });
+}
+function blobToBase64(blob){
+ return new Promise((resolve,reject)=>{
+  const r=new FileReader();r.onload=()=>resolve(String(r.result).split(",")[1]||"");
+  r.onerror=()=>reject(r.error);r.readAsDataURL(blob);
+ });
+}
+(async()=>{
+ try{
+  keys=Object.keys(localStorage).filter(k=>/^horizonte-/i.test(k));
+  const db=await openDb();
+  if(db){dbRecords=await allRecords(db);db.close();}
+  const count=keys.length+dbRecords.length;
+  statusEl.textContent=count
+   ? count+" item(ns) do Horizonte encontrados neste navegador. O conteúdo só será enviado depois do clique."
+   : "Não encontrei dados antigos neste navegador. Nada será enviado.";
+  if(count){send.disabled=false;send.textContent="Transferir para o Google Drive";ready=true;}
+ }catch(e){
+  statusEl.className="status error";statusEl.textContent="Não consegui ler o armazenamento do Horizonte: "+(e.message||e);
+ }
+})();
+send.addEventListener("click",async()=>{
+ if(!ready)return;
+ send.disabled=true;send.textContent="Preparando…";
+ try{
+  const payload={};
+  keys.forEach(k=>{const v=localStorage.getItem(k);if(v!==null)payload[k]=v;});
+  if(dbRecords.length){
+   const records=[];
+   for(const row of dbRecords){
+    const item={...row};
+    if(item.blob instanceof Blob){
+     item.blob={__horizonteBlob:true,type:item.blob.type||"application/octet-stream",data:await blobToBase64(item.blob)};
+    }
+    records.push(item);
+   }
+   payload["horizonte-central-files-v1"]=JSON.stringify(records);
+  }
+  const encoded=JSON.stringify(payload);
+  const bytes=new Blob([encoded]).size;
+  if(bytes>24000000)throw new Error("Os dados passam de 24 MB; para evitar uma transferência incompleta, ela foi interrompida. Seus dados antigos continuam intactos.");
+  if(!Object.keys(payload).length)throw new Error("Não há progresso para transferir.");
+  statusEl.className="status";statusEl.textContent="Enviando "+Object.keys(payload).length+" registro(s) ao Google Drive…";
+  document.getElementById("payload").value=encoded;
+  document.getElementById("post").submit();
+ }catch(e){
+  statusEl.className="status error";statusEl.textContent=e.message||String(e);
+  send.disabled=false;send.textContent="Tentar novamente";
+ }
+});
+</script>
+</body>
+</html>
